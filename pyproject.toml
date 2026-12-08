@@ -35,7 +35,7 @@ dev = [
   "pytest-cov",
   "pytest-asyncio>=1.3.0",
   "ruff==0.17.6",
-  "zuban==0.11.1",
+  "zuban==0.11.2",
 ]
 
 [project.scripts]
